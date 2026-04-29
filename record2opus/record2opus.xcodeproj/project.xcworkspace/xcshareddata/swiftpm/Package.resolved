@@ -1,0 +1,33 @@
+{
+  "originHash" : "18624e75b2730425ba06d75380bb7354970b936efb7db26d6dfe6a790b6a0589",
+  "pins" : [
+    {
+      "identity" : "opus",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/okferret/opus.git",
+      "state" : {
+        "revision" : "08b56fe3d1227aafcc1bcc8faf65398a6cd96035",
+        "version" : "1.6.1"
+      }
+    },
+    {
+      "identity" : "record_ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/imbears/record_ios.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "8e1705cd4281bc43e0296c5227a0e260d25b3125"
+      }
+    },
+    {
+      "identity" : "snapkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SnapKit/SnapKit.git",
+      "state" : {
+        "revision" : "2842e6e84e82eb9a8dac0100ca90d9444b0307f4",
+        "version" : "5.7.1"
+      }
+    }
+  ],
+  "version" : 3
+}
